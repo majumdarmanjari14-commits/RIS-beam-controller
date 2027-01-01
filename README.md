@@ -31,7 +31,7 @@ Each tile has only two states: 0° (bit 0) or 180° (bit 1). Rounding the ideal 
 0011 0011 0011 0011
 ```
 
-![1-bit beam pattern](beam_1bit.png)
+![1-bit beam pattern](waveform1bit.png)
 
 There are **two** equal beams, close to +30° and −30°, although only +30° was wanted.
 
@@ -41,7 +41,7 @@ There are **two** equal beams, close to +30° and −30°, although only +30° w
 
 Each tile now has four states: 0°, 90°, 180° or 270°.
 
-![2-bit beam pattern](beam_2bit.png)
+![2-bit beam pattern](waveform2bit.png)
 
 The twin beam disappears, and all 16 reflections add up fully at +30°.
 
